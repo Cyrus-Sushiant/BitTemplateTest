@@ -1,0 +1,37 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="DebugBlazorServer" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Folder Name="/.SolutionItems/" />
+  <Folder Name="/.SolutionItems/.docs/" />
+  <Folder Name="/.SolutionItems/.github/" />
+  <Folder Name="/.SolutionItems/.github/agents/" />
+  <Folder Name="/.SolutionItems/.github/prompts/" />
+  <Folder Name="/.SolutionItems/.github/workflows/" />
+  <Folder Name="/.SolutionItems/.grafana/">
+    <File Path="BitTemplateTest/.grafana/dashboard.json" />
+    <File Path="BitTemplateTest/.grafana/README.MD" />
+  </Folder>
+  <Folder Name="/Client/">
+    <Project Path="BitTemplateTest/src/Client/BitTemplateTest.Client.Core/BitTemplateTest.Client.Core.csproj" />
+    <Project Path="BitTemplateTest/src/Client/BitTemplateTest.Client.Maui/BitTemplateTest.Client.Maui.csproj">
+      <Deploy />
+    </Project>
+    <Project Path="BitTemplateTest/src/Client/BitTemplateTest.Client.Web/BitTemplateTest.Client.Web.csproj" />
+    <Project Path="BitTemplateTest/src/Client/BitTemplateTest.Client.Windows/BitTemplateTest.Client.Windows.csproj" />
+  </Folder>
+  <Folder Name="/Server/">
+    <Project Path="BitTemplateTest/src/Server/BitTemplateTest.Server.Api/BitTemplateTest.Server.Api.csproj" />
+    <Project Path="BitTemplateTest/src/Server/BitTemplateTest.Server.AppHost/BitTemplateTest.Server.AppHost.csproj" />
+    <Project Path="BitTemplateTest/src/Server/BitTemplateTest.Server.Shared/BitTemplateTest.Server.Shared.csproj" />
+    <Project Path="BitTemplateTest/src/Server/BitTemplateTest.Server.Web/BitTemplateTest.Server.Web.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="BitTemplateTest/src/Shared/BitTemplateTest.Shared.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="BitTemplateTest/src/Tests/BitTemplateTest.Tests.csproj" />
+  </Folder>
+</Solution>

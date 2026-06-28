@@ -1,0 +1,27 @@
+@inherits LayoutComponentBase
+
+<CascadingValue Value="currentDir">
+    <CascadingValue Value="currentUser">
+        <CascadingValue Value="currentTheme">
+            <CascadingValue Value="currentRouteData">
+                <CascadingValue Name="@Parameters.IsOnline" Value="IsOnline">
+
+                    <AppHeadContents />
+
+                    <AppShell NavPanelItems="navPanelItems" IsIdentityPage="isIdentityPage">
+                        @Body
+                    </AppShell>
+
+                    <ForceUpdateSnackBar />
+                    <AppAiChatPanel />
+                    <AppSnackBar />
+                    <AppDiagnosticModal />
+                    <JobProgress />
+                    <BitProModalContainer ModalParameters="ModalParameters" />
+                    <AppJsBridge />
+
+                </CascadingValue>
+            </CascadingValue>
+        </CascadingValue>
+    </CascadingValue>
+</CascadingValue>

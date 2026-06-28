@@ -1,0 +1,62 @@
+{
+    "profiles": {
+        "BitTemplateTest.Server.Api": {
+            "commandName": "Project",
+            "launchBrowser": true,
+            "launchUrl": "scalar",
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            },
+            "dotnetRunMessages": true,
+            "applicationUrl": "http://*:5038"
+        },
+        "WSL": {
+            "commandName": "WSL2",
+            "launchBrowser": true,
+            "launchUrl": "scalar",
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "http://*:5038"
+            }
+        },
+        "Docker": {
+            "commandName": "SdkContainer",
+            "launchBrowser": true,
+            "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}/scalar",
+            "DockerfileRunArguments": "-v C:\\DockerVolumes\\22906B77-ADC1-4C99-AAE2-52A6AE7AEBCD:/container_volume",
+            "environmentVariables": {
+                "ASPNETCORE_HTTP_PORTS": "5038",
+                "ConnectionStrings__sqlite": "Data Source=/container_volume/App_Data/BitTemplateTestDb.db;"
+            },
+            "publishAllPorts": true,
+            "useSSL": false,
+            "httpPort": 5038
+        },
+        "IIS Express": {
+            "commandName": "IISExpress",
+            "launchBrowser": true,
+            "launchUrl": "scalar",
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            }
+        },
+        "IIS": {
+            "commandName": "IIS",
+            "launchBrowser": true,
+            "environmentVariables": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            }
+        }
+    },
+    "iisSettings": {
+        "windowsAuthentication": false,
+        "anonymousAuthentication": true,
+        "iis": {
+            "applicationUrl": "http://localhost:5038/"
+        },
+        "iisExpress": {
+            "applicationUrl": "http://localhost:5038/"
+        }
+    },
+    "$schema": "http://json.schemastore.org/launchsettings.json"
+}

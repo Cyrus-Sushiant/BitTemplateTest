@@ -1,0 +1,15 @@
+{
+  "solution": {
+    "path": "BitTemplateTest.slnx",
+    "projects": [
+      "src\\Client\\BitTemplateTest.Client.Core\\BitTemplateTest.Client.Core.csproj",
+      "src\\Client\\BitTemplateTest.Client.Web\\BitTemplateTest.Client.Web.csproj",
+      "src\\Server\\BitTemplateTest.Server.AppHost\\BitTemplateTest.Server.AppHost.csproj",
+      "src\\Server\\BitTemplateTest.Server.Api\\BitTemplateTest.Server.Api.csproj",
+      "src\\Server\\BitTemplateTest.Server.Shared\\BitTemplateTest.Server.Shared.csproj",
+      "src\\Server\\BitTemplateTest.Server.Web\\BitTemplateTest.Server.Web.csproj",
+      "src\\Shared\\BitTemplateTest.Shared.csproj",
+      "src\\Tests\\BitTemplateTest.Tests.csproj"
+    ]
+  }
+}
